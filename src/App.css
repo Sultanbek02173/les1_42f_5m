@@ -1,38 +1,72 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+    font-family: 'Raleway';
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+/* Header */
+
+.container{
+    max-width: 1110px;
+    margin: 0 auto;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.header{
+    background-color: #E1EDE6;
+    padding: 33px 0;
 }
 
-.App-link {
-  color: #61dafb;
+.header_cont{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+li{
+    list-style: none;
+}
+
+.header_navigate{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* banner */
+
+.banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner_content h1{
+    font-size: 60px;
+    font-weight: 500;
+    width: 95%;
+    margin-bottom: 20px;
+}
+
+.banner_content h1 span{
+    color: #598D66;
+}
+
+.banner_content p{
+    color: #86928B;
+    font-size: 18px;
+    margin-bottom: 60px;
+}
+
+.banner_content button{
+    background-color: transparent;
+    border: 1px solid #598D66;
+    color: #598D66;
+    padding: 21px 60px;
 }
